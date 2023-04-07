@@ -1,1 +1,1 @@
-Welcome to the resy-booking-bot wiki!
+This page is meant to contain more in-depth detail on how to get started with the bot. In general, if you've been programming for a while and have enough sufficient experience, the [README](https://github.com/Alkaar/resy-booking-bot#readme) should be all that you need. However, if you are new to programming or have gaps in your knowledge, hopefully, this documentation should help you.
