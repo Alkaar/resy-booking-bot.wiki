@@ -18,6 +18,12 @@ Downloading the code via the GitHub website is the easiest way to do it. Using g
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
 ## IntelliJ
+[IntelliJ](https://www.jetbrains.com/idea/) is a popular IDE or `I`ntegrated `D`evelopment `E`nvironment for programmers. There are many flavors out there but we will use this one as an example on a Mac but you can also download it for Windows and Linux as well.
+
+After you have [downloaded](https://www.jetbrains.com/idea/download/) and installed IntelliJ you should open it and open up the parent path of where you downloaded the code.
+
+![IntelliJ Open Project](https://user-images.githubusercontent.com/6472561/233794957-d081310c-9750-4519-af85-829e1296220e.png)
+
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
 # Running the Bot
