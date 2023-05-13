@@ -25,6 +25,7 @@ After you have [downloaded](https://www.jetbrains.com/idea/download/) and instal
 ![IntelliJ Open Project](https://user-images.githubusercontent.com/6472561/233794957-d081310c-9750-4519-af85-829e1296220e.png)
 
 Optional: You may see the following prompt on your screen. Click `Enable`. This formats the code to be in a more readable format.
+
 ![Scalafmt](https://github.com/Alkaar/resy-booking-bot/assets/6472561/855345f2-c8ff-4235-ba3c-9efe28d5824e)
 
 On the top right-hand side, you should see the words `sbt` sideways. Click this. It will open up another window. Click the button farthest to the left with two arrows circling each other <img width="20" alt="Reload" src="https://github.com/Alkaar/resy-booking-bot/assets/6472561/4e5107a1-dc95-48ff-bf46-05e9c92a2232">. This will load your project and download all library dependencies.
