@@ -1,12 +1,15 @@
 # Table of Contents
-1. [Downloading the Code](#download-the-code-)
-2. [Setting the Bot Up](#setting-the-bot-up)
-   1. [IDE](#ide)
-      1. [Troubleshooting](#troubleshooting)
-   2. [sbt](#sbt)
-3. [Running the Bot](#running-the-bot)
+1. [Downloading the Code](#downloading-the-code)
+2. [Setting Up the Bot](#setting-up-the-bot)
+   1. [IDE](#setting-up-the-bot-ide)
+      1. [Troubleshooting](#setting-up-the-bot-troubleshooting)
+   2. [sbt](#setting-up-the-bot-sbt)
+3. [Configuring the resyConfig.conf File](#configuring-the-resyconfig-conf-file)
+4. [Running the Bot](#running-the-bot)
+   1. [IDE](#running-the-bot-ide)
+   2. [sbt](#running-the-bot-sbt)
 
-# Downloading the Code 💻 
+# Downloading the Code 💻 <a name="downloading-the-code"></a>
 
 There are two main ways to download the code, via the git command line or the GitHub website. This is already well documented on the web so I will simply point to those resources here.
 * Via GitHub command line 
@@ -16,10 +19,10 @@ There are two main ways to download the code, via the git command line or the Gi
 
 Downloading the code via the GitHub website is the easiest way to do it. Using git command line is the preferred way but requires more steps and is for more advanced users.
 
-# Setting the Bot Up
+# Setting Up the Bot 🚧 <a name="setting-up-the-bot"></a>
 There are two common ways to set up the bot. Using an IDE or `I`ntegrated `D`evelopment `E`nvironment or using sbt. Setting up the IDE takes more effort but is easier to work with. sbt is faster to get it up and running but harder to work with. I would recommend setting up the IDE but if you are brand new to coding and you just want to get it up and running as quickly as possible, you may want to try the sbt route.
 
-## IDE
+## IDE <a name="setting-up-the-bot-ide"></a>
 [IntelliJ](https://www.jetbrains.com/idea/) is a popular IDE for programmers. There are many flavors out there but we will use this one as an example on a Mac but you can also download it for Windows and Linux as well.
 
 After you have [downloaded](https://www.jetbrains.com/idea/download/) and installed IntelliJ, you should open it and open up the parent path of where you downloaded the code.
@@ -34,7 +37,7 @@ On the top right-hand side, you should see the words `sbt` sideways. Click this.
 
 You should be ready to go after completing the above steps.
 
-### Troubleshooting
+### Troubleshooting 🛠️ <a name="setting-up-the-bot-troubleshooting"></a>
 **Cannot determine Java VM executable in current project's SDK**
 
 Your Java version is not set correctly. Go to `File` ➡️ `Project Structure...` and set the proper Java Version. The highest version you have should be sufficient.
@@ -50,8 +53,22 @@ To fix this, go to `File` ➡️ `Project Structure...` and then select `Modules
 
 ![Project Structure](https://github.com/Alkaar/resy-booking-bot/assets/6472561/a26444e2-b961-45bc-8c4d-a5ac36b0e707)
 
-## sbt
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+## sbt <a name="setting-up-the-bot-sbt"></a>
 
-# Running the Bot
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+[sbt](https://www.scala-sbt.org/) is a build tool for Scala. It allows you to work with your Scala project completely in the command line.
+
+Navigate to the root directory of the code that you downloaded. Run `sbt`, then run `compile`. If was able to run successfully without error, then you're done!
+
+# Configuring the `resyConfig.conf` File <a name="configuring-the-resyconfig-conf-file"></a>
+Work in progress...
+
+# Running the Bot 🏎️ <a name="running-the-bot"></a>
+Depending on which way you set up the bot, you can either run it inside of your IDE or via sbt.
+
+## IDE <a name="running-the-bot-ide"></a>
+
+Again we will use IntelliJ here since it is a popular IDE for programmers. On the top right-hand side of the screen there should be a green arrow facing right <img width="18" alt="IntelliJ Run" src="https://github.com/Alkaar/resy-booking-bot/assets/6472561/775e7dc0-5e23-454b-97c0-026cba680ea9">. Click this, and it will run the bot.
+
+## sbt <a name="running-the-bot-sbt"></a>
+
+Type `sbt` to start the sbt instance, then type `run`. It will have some output then bring you back to the sbt prompt. Do not exit out of the sbt prompt as this will kill the bot. The bot is running inside the sbt instance and will wake up at the appropriate time to snipe a reservation.
