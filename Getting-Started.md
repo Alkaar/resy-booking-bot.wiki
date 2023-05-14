@@ -38,16 +38,20 @@ On the top right-hand side, you should see the words `sbt` sideways. Click this.
 You should be ready to go after completing the above steps.
 
 ### Troubleshooting 🛠️ <a name="setting-up-the-bot-troubleshooting"></a>
-**Cannot determine Java VM executable in current project's SDK**
+**1. Cannot determine Java VM executable in current project's SDK**
 
 Your Java version is not set correctly. Go to `File` ➡️ `Project Structure...` and set the proper Java Version. The highest version you have should be sufficient.
 <img width="777" alt="Java Version" src="https://github.com/Alkaar/resy-booking-bot/assets/6472561/b92be82d-b205-4fe9-8987-ac1583013fa5">
 
-**Can't see folders on the left-hand side**
+**2. Folder hierarchy incorrect on the left-hand side**
 
 Sometimes the project doesn't load up correctly and can look like the screenshot below.
 
-<img width="217" alt="Bad Folders" src="https://github.com/Alkaar/resy-booking-bot/assets/6472561/beb2de20-3eed-4158-934a-aa34e7cdb6bc">
+<img width="217" alt="Bad Folder Structure" src="https://github.com/Alkaar/resy-booking-bot/assets/6472561/beb2de20-3eed-4158-934a-aa34e7cdb6bc">
+
+Below is an example of how the folder hierarchy should look like. **Note that the Scala folder is blue.**
+
+![Correct Folder Structure](https://github.com/Alkaar/resy-booking-bot/assets/6472561/426d73d7-e26e-4940-9b2f-528c98cfcf1f)
 
 To fix this, go to `File` ➡️ `Project Structure...` and then select `Modules`. Depending on what you see on the right you may have to create or import a new module. Below is a screenshot of what you ultimately want to see.
 
@@ -68,6 +72,10 @@ Depending on which way you set up the bot, you can either run it inside of your 
 ## IDE <a name="running-the-bot-ide"></a>
 
 Again we will use IntelliJ here since it is a popular IDE for programmers. On the top right-hand side of the screen there should be a green arrow facing right <img width="18" alt="IntelliJ Run" src="https://github.com/Alkaar/resy-booking-bot/assets/6472561/775e7dc0-5e23-454b-97c0-026cba680ea9">. Click this, and it will run the bot.
+
+Sometimes, IntelliJ isn't able to auto-create the run config properly. In which case you may have to create it manually. See screenshot below for how it should look like.
+
+![IntelliJ Run Config](https://github.com/Alkaar/resy-booking-bot/assets/6472561/3ccab74e-9fdc-4baa-a6c3-306c2d711577)
 
 ## sbt <a name="running-the-bot-sbt"></a>
 
