@@ -1,12 +1,12 @@
 # Table of Contents
-1. [Downloading the Code](#download-the-code)
+1. [Downloading the Code](#download-the-code-)
 2. [Setting the Bot Up](#setting-the-bot-up)
    1. [IDE](#ide)
       1. [Troubleshooting](#troubleshooting)
    2. [sbt](#sbt)
 3. [Running the Bot](#running-the-bot)
 
-# Downloading the Code
+# Downloading the Code 💻 
 
 There are two main ways to download the code, via the git command line or the GitHub website. This is already well documented on the web so I will simply point to those resources here.
 * Via GitHub command line 
