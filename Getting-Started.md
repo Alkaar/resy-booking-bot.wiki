@@ -1,6 +1,9 @@
 # Table of Contents
 1. [Downloading the Code](#download-the-code)
 2. [Setting the Bot Up](#setting-the-bot-up)
+   1. [IDE](#ide)
+      1. [Troubleshooting](#troubleshooting)
+   2. [sbt](#sbt)
 3. [Running the Bot](#running-the-bot)
 
 # Downloading the Code
@@ -14,11 +17,10 @@ There are two main ways to download the code, via the git command line or the Gi
 Downloading the code via the GitHub website is the easiest way to do it. Using git command line is the preferred way but requires more steps and is for more advanced users.
 
 # Setting the Bot Up
-## sbt
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+There are two common ways to set up the bot. Using an IDE or `I`ntegrated `D`evelopment `E`nvironment or using sbt. Setting up the IDE takes more effort but is easier to work with. sbt is faster to get it up and running but harder to work with. I would recommend setting up the IDE but if you are brand new to coding and you just want to get it up and running as quickly as possible, you may want to try the sbt route.
 
-## IntelliJ
-[IntelliJ](https://www.jetbrains.com/idea/) is a popular IDE or `I`ntegrated `D`evelopment `E`nvironment for programmers. There are many flavors out there but we will use this one as an example on a Mac but you can also download it for Windows and Linux as well.
+## IDE
+[IntelliJ](https://www.jetbrains.com/idea/) is a popular IDE for programmers. There are many flavors out there but we will use this one as an example on a Mac but you can also download it for Windows and Linux as well.
 
 After you have [downloaded](https://www.jetbrains.com/idea/download/) and installed IntelliJ, you should open it and open up the parent path of where you downloaded the code.
 
@@ -30,12 +32,25 @@ Optional: You may see the following prompt on your screen. Click `Enable`. This 
 
 On the top right-hand side, you should see the words `sbt` sideways. Click this. It will open up another window. Click the button farthest to the left with two arrows circling each other <img width="20" alt="Reload" src="https://github.com/Alkaar/resy-booking-bot/assets/6472561/4e5107a1-dc95-48ff-bf46-05e9c92a2232">. This will load your project and download all library dependencies.
 
+You should be ready to go after completing the above steps.
+
 ### Troubleshooting
 **Cannot determine Java VM executable in current project's SDK**
 
 Your Java version is not set correctly. Go to `File` ➡️ `Project Structure...` and set the proper Java Version. The highest version you have should be sufficient.
 <img width="777" alt="Java Version" src="https://github.com/Alkaar/resy-booking-bot/assets/6472561/b92be82d-b205-4fe9-8987-ac1583013fa5">
 
+**Can't see folders on the left-hand side**
+
+Sometimes the project doesn't load up correctly and can look like the screenshot below.
+
+<img width="217" alt="Bad Folders" src="https://github.com/Alkaar/resy-booking-bot/assets/6472561/beb2de20-3eed-4158-934a-aa34e7cdb6bc">
+
+To fix this, go to `File` ➡️ `Project Structure...` and then select `Modules`. Depending on what you see on the right you may have to create or import a new module. Below is a screenshot of what you ultimately want to see.
+
+![Project Structure](https://github.com/Alkaar/resy-booking-bot/assets/6472561/a26444e2-b961-45bc-8c4d-a5ac36b0e707)
+
+## sbt
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
 # Running the Bot
