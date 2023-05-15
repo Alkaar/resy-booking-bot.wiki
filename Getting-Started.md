@@ -5,11 +5,12 @@
       1. [Troubleshooting](#setting-up-the-bot-troubleshooting)
    2. [sbt](#setting-up-the-bot-sbt)
 3. [Configuring the resyConfig.conf File](#configuring-the-resyconfig-conf-file)
-4. [Running the Bot](#running-the-bot)
+4. [Last Minute Flight Check](#last-minute-flight-check)
+5. [Running the Bot](#running-the-bot)
    1. [IDE](#running-the-bot-ide)
    2. [sbt](#running-the-bot-sbt)
 
-# Downloading the Code 💻 <a name="downloading-the-code"></a>
+# 1. Downloading the Code 💻 <a name="downloading-the-code"></a>
 
 There are two main ways to download the code, via the git command line or the GitHub website. This is already well documented on the web so I will simply point to those resources here.
 * Via GitHub command line 
@@ -19,7 +20,7 @@ There are two main ways to download the code, via the git command line or the Gi
 
 Downloading the code via the GitHub website is the easiest way to do it. Using git command line is the preferred way but requires more steps and is for more advanced users.
 
-# Setting Up the Bot 🚧 <a name="setting-up-the-bot"></a>
+# 2. Setting Up the Bot 🚧 <a name="setting-up-the-bot"></a>
 There are two common ways to set up the bot. Using an IDE or `I`ntegrated `D`evelopment `E`nvironment or using sbt. Setting up the IDE takes more effort but is easier to work with. sbt is faster to get it up and running but harder to work with. I would recommend setting up the IDE but if you are brand new to coding and you just want to get it up and running as quickly as possible, you may want to try the sbt route.
 
 ## IDE <a name="setting-up-the-bot-ide"></a>
@@ -63,10 +64,27 @@ To fix this, go to `File` ➡️ `Project Structure...` and then select `Modules
 
 Navigate to the root directory of the code that you downloaded. Run `sbt`, then run `compile`. If was able to run successfully without error, then you're done!
 
-# Configuring the `resyConfig.conf` File <a name="configuring-the-resyconfig-conf-file"></a>
-Work in progress...
+# 3. Configuring the `resyConfig.conf` File <a name="configuring-the-resyconfig-conf-file"></a>
+The `resyConfig.conf` needs to be populated with the specifics of your account, restaurant, reservation preferences, and when for the bot to fire. **Note, you will not need to share any personal information to use this bot!** You will need to use your browser's web console to visit Resy for the specific restaurant you want to snipe the reservation at. The web console will help you gather the information you need. Any browser will work, but we will use Chrome's web console in this example which is called `DevTools`. Below is a screenshot of what DevTools looks like.
 
-# Running the Bot 🏎️ <a name="running-the-bot"></a>
+<img width="1792" alt="Chrome DevTools" src="https://github.com/Alkaar/resy-booking-bot/assets/6472561/749daace-133f-4559-b454-e4b2cf198abc">
+
+Open up your Chrome browser and press `F12` which will open up DevTools. Ensure the `Network` tab is selected at the top. Visit the main Resy website for the restaurant you want to snipe the reservation at. You will notice that the DevTools window will start to fill up. In the top left-hand corner is a textbox that says `Filter`. Type the word `find`. Select any row, then select the `Payload` tab. Find the row that shows only a single `venue_id` number. There might be more than one row that has a single `venue_id` number. That's ok, just pick anyone. This row will have all the information you need. See the below screenshot for what it should look like.
+
+<img width="585" alt="find API call" src="https://github.com/Alkaar/resy-booking-bot/assets/6472561/3c0aa100-43a2-46c2-975c-ecc8cbbf117e">
+
+Below are the specifics of where to find each piece of information for the `resyConfig.conf` file.
+
+| Field               | Tab     | Where |
+|---------------------|---------|-------|
+| resyKeys.api-key    | Headers | Below the `Request Headers` section, look for a request header called `x-resy-auth-token`. |
+| resyKeys.auth-token | Headers | Below the `Request Headers` section, look for a request header called `Authorization`. You only need the characters after `ResyAPI api_key=`. Drop the double quotes. |
+| resDetails.venue-id | Payload | Look for the numeric value right next to `venue_id`. |
+
+# 4. Last Minute Flight Check ✈️ <a name="last-minute-flight-check"></a>
+Be sure you have a credit card associated with your Resy account and that the credit card is not expired or else the bot won't work!
+
+# 5. Running the Bot 🏎️ <a name="running-the-bot"></a>
 Depending on which way you set up the bot, you can either run it inside of your IDE or via sbt.
 
 ## IDE <a name="running-the-bot-ide"></a>
